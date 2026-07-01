@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopee Milionário — Aprenda a Ser Afiliado Shopee do Zero</title>
+<meta name="description" content="Curso completo para você aprender a ser afiliado Shopee: como criar links, divulgar nas redes sociais e gerar comissões. Por apenas R$19,99.">
+<meta name="keywords" content="afiliado shopee, como ser afiliado shopee, curso afiliado shopee, ganhar dinheiro shopee, renda extra shopee, shopee afiliados">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Shopee Milionário — Aprenda a Ser Afiliado Shopee">
+<meta property="og:description" content="Curso completo de afiliados Shopee, do zero ao primeiro link vendido.">
+<meta property="og:type" content="product">
+
+<style>
+  :root {
+    --laranja: #EE4D2D;
+    --laranja-escuro: #C73E1D;
+    --creme: #FFF8F2;
+    --azul-noite: #1A1A2E;
+    --verde-confirma: #00875A;
+    --cinza-texto: #5C5C6E;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: var(--creme);
+    color: var(--azul-noite);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3 { font-family: 'Trebuchet MS', system-ui, sans-serif; font-weight: 800; }
+
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, var(--laranja) 0%, var(--laranja-escuro) 100%);
+    color: white;
+    padding: 60px 0 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    bottom: -50px; right: -50px;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .eyebrow {
+    display: inline-block;
+    background: rgba(255,255,255,0.18);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.15;
+    margin-bottom: 18px;
+    max-width: 700px;
+  }
+  .hero p.lead {
+    font-size: 1.15rem;
+    max-width: 560px;
+    opacity: 0.95;
+    margin-bottom: 32px;
+  }
+
+  .cta-btn {
+    display: inline-block;
+    background: var(--azul-noite);
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+    padding: 18px 38px;
+    border-radius: 10px;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .cta-btn:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(0,0,0,0.3); }
+  .cta-sub { margin-top: 14px; font-size: 0.9rem; opacity: 0.85; }
+
+  /* SECTION GENERIC */
+  section { padding: 70px 0; }
+  .section-title {
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+    text-align: center;
+    margin-bottom: 14px;
+  }
+  .section-sub {
+    text-align: center;
+    color: var(--cinza-texto);
+    max-width: 560px;
+    margin: 0 auto 50px;
+  }
+
+  /* PROBLEMA */
+  .problema-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+  }
+  .problema-card {
+    background: white;
+    border: 1px solid #F0E4DB;
+    border-radius: 14px;
+    padding: 28px;
+  }
+  .problema-card .icone { font-size: 1.8rem; margin-bottom: 12px; }
+  .problema-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+  .problema-card p { color: var(--cinza-texto); font-size: 0.95rem; }
+
+  /* O QUE VOCE APRENDE */
+  .aprende {
+    background: white;
+  }
+  .modulos {
+    display: grid;
+    gap: 18px;
+  }
+  .modulo {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    background: var(--creme);
+    border-radius: 12px;
+    padding: 22px 24px;
+    border-left: 4px solid var(--laranja);
+  }
+  .modulo .num {
+    font-weight: 800;
+    color: var(--laranja);
+    font-size: 1.3rem;
+    min-width: 36px;
+  }
+  .modulo h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .modulo p { color: var(--cinza-texto); font-size: 0.95rem; }
+
+  /* PARA QUEM */
+  .para-quem {
+    background: var(--azul-noite);
+    color: white;
+  }
+  .para-quem .section-title, .para-quem .section-sub { color: white; }
+  .para-quem .section-sub { opacity: 0.75; }
+  .lista-quem {
+    max-width: 600px;
+    margin: 0 auto;
+    list-style: none;
+  }
+  .lista-quem li {
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .lista-quem li:last-child { border-bottom: none; }
+  .lista-quem .check { color: #4ADE80; font-weight: 800; font-size: 1.1rem; }
+
+  /* PREÇO */
+  .preco-box {
+    background: white;
+    border: 2px solid var(--laranja);
+    border-radius: 18px;
+    max-width: 460px;
+    margin: 0 auto;
+    padding: 40px 32px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(238,77,45,0.12);
+  }
+  .preco-box .tag {
+    background: var(--verde-confirma);
+    color: white;
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+  }
+  .preco-box .valor {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--laranja);
+    margin-bottom: 4px;
+  }
+  .preco-box .valor span { font-size: 1.2rem; vertical-align: top; }
+  .preco-box .acesso { color: var(--cinza-texto); font-size: 0.9rem; margin-bottom: 28px; }
+  .preco-box .cta-btn { width: 100%; text-align: center; background: var(--laranja); }
+  .preco-box .cta-btn:hover { background: var(--laranja-escuro); }
+  .seguranca { margin-top: 20px; font-size: 0.85rem; color: var(--cinza-texto); }
+
+  /* FAQ */
+  .faq-item {
+    border-bottom: 1px solid #F0E4DB;
+    padding: 22px 0;
+  }
+  .faq-item h3 { font-size: 1.05rem; margin-bottom: 8px; }
+  .faq-item p { color: var(--cinza-texto); font-size: 0.95rem; }
+
+  footer {
+    background: var(--azul-noite);
+    color: rgba(255,255,255,0.6);
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.85rem;
+  }
+
+  @media (max-width: 600px) {
+    section { padding: 50px 0; }
+    .hero { padding: 50px 0 60px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <span class="eyebrow">CURSO ONLINE · ACESSO IMEDIATO</span>
+    <h1>Aprenda a ser Afiliado Shopee do zero e comece a gerar suas primeiras comissões</h1>
+    <p class="lead">Shopee Milionário é o curso completo para quem quer entender como funciona o programa de afiliados da Shopee, criar seus links e divulgar de forma certa nas redes sociais.</p>
+    <a href="https://pay.cakto.com.br/rv793u7_950066" class="cta-btn" id="cta-hero">Quero começar agora — R$19,99</a>
+    <p class="cta-sub">Acesso vitalício · Pagamento único · Acesso por celular ou computador</p>
+  </div>
+</header>
+
+<section class="problema">
+  <div class="container">
+    <h2 class="section-title">Você já tentou ser afiliado e não sabia por onde começar?</h2>
+    <p class="section-sub">É muito comum começar sem direção e desistir antes mesmo do primeiro resultado.</p>
+    <div class="problema-grid">
+      <div class="problema-card">
+        <div class="icone">🔗</div>
+        <h3>Não sabe gerar o link certo</h3>
+        <p>Sem saber configurar corretamente, o link de afiliado simplesmente não gera comissão.</p>
+      </div>
+      <div class="problema-card">
+        <div class="icone">📱</div>
+        <h3>Não sabe onde divulgar</h3>
+        <p>Postar sem estratégia faz o link passar despercebido e ninguém clicar.</p>
+      </div>
+      <div class="problema-card">
+        <div class="icone">😵</div>
+        <h3>Informação solta e confusa</h3>
+        <p>Vídeos soltos na internet deixam mais dúvidas do que respostas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="aprende">
+  <div class="container">
+    <h2 class="section-title">O que você vai aprender no curso</h2>
+    <p class="section-sub">Um passo a passo organizado, do básico ao avançado, para você sair do zero.</p>
+    <div class="modulos">
+      <div class="modulo">
+        <span class="num">01</span>
+        <div>
+          <h3>Como funciona o programa de afiliados Shopee</h3>
+          <p>Entenda a estrutura do programa, comissões e como o sistema de rastreamento de cliques funciona.</p>
+        </div>
+      </div>
+      <div class="modulo">
+        <span class="num">02</span>
+        <div>
+          <h3>Criando e configurando seus links</h3>
+          <p>Passo a passo prático para gerar seus links de afiliado corretamente, sem erros.</p>
+        </div>
+      </div>
+      <div class="modulo">
+        <span class="num">03</span>
+        <div>
+          <h3>Estratégias de divulgação</h3>
+          <p>Como divulgar nas redes sociais de forma natural, sem parecer propaganda forçada.</p>
+        </div>
+      </div>
+      <div class="modulo">
+        <span class="num">04</span>
+        <div>
+          <h3>Escolhendo os produtos certos</h3>
+          <p>Como identificar produtos com mais chance de conversão dentro da Shopee.</p>
+        </div>
+      </div>
+      <div class="modulo">
+        <span class="num">05</span>
+        <div>
+          <h3>Organização e consistência</h3>
+          <p>Como manter uma rotina de divulgação sem depender de sorte.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="para-quem">
+  <div class="container">
+    <h2 class="section-title">Para quem é esse curso</h2>
+    <p class="section-sub">Feito para quem está começando do absoluto zero.</p>
+    <ul class="lista-quem">
+      <li><span class="check">✓</span> Quem nunca foi afiliado e quer aprender do início</li>
+      <li><span class="check">✓</span> Quem já tentou sozinho e não teve resultado</li>
+      <li><span class="check">✓</span> Quem tem celular e redes sociais e quer usar isso a seu favor</li>
+      <li><span class="check">✓</span> Quem busca uma fonte de renda extra sem precisar investir alto</li>
+    </ul>
+  </div>
+</section>
+
+<section class="preco">
+  <div class="container">
+    <h2 class="section-title">Comece hoje mesmo</h2>
+    <p class="section-sub">Acesso imediato após a confirmação do pagamento.</p>
+    <div class="preco-box">
+      <span class="tag">PAGAMENTO ÚNICO</span>
+      <div class="valor"><span>R$</span>19,99</div>
+      <p class="acesso">Acesso vitalício ao curso completo</p>
+      <a href="https://pay.cakto.com.br/rv793u7_950066" class="cta-btn" id="cta-preco">Quero garantir meu acesso</a>
+      <p class="seguranca">🔒 Pagamento processado de forma segura via Kiwify</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="container">
+    <h2 class="section-title">Perguntas frequentes</h2>
+    <div class="faq-item">
+      <h3>Preciso ter experiência para começar?</h3>
+      <p>Não. O curso foi feito para quem está começando do zero, sem nenhum conhecimento prévio.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Preciso investir dinheiro além do curso?</h3>
+      <p>Não é necessário. As estratégias ensinadas usam ferramentas e redes sociais gratuitas.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Por quanto tempo tenho acesso ao curso?</h3>
+      <p>O acesso é vitalício, você pode assistir quando e quantas vezes quiser.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Como recebo o acesso após a compra?</h3>
+      <p>O acesso é liberado automaticamente por e-mail logo após a confirmação do pagamento.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Shopee Milionário © 2026 · Este produto não possui qualquer vínculo oficial com a Shopee.</p>
+  </div>
+</footer>
+
+</body>
+</html>
